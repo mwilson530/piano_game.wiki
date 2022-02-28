@@ -1,0 +1,5 @@
+Welcome to the piano_game wiki!
+
+This piano game is based on a mashup of the famous kids games Bop-it and Piano Tiles. It will utilize an arduino to generate a random pattern of keys to press at a slowly increasing rate. Miss a key and its game over. The Keys for this game will be unique as they can be any conductive surface. Alligator clips wired into the 6 arduino analog ports can be attached to any conductive object instantly making it a viable key. The user will wear a bracelet connected to power so that when they touch one of their self made keys they will complete the circuit and the arduino will recognize it as a key press. LED's will be utilized to show which keys need to be pressed and difficulty will slowly increase by shortening delays between key patterns. 
+
+The inspiration for this game came from the disabled community. Children with cerebral palsy often have trouble pressing small keys on a keyboard, with this kind of functionality children can play with easy to touch objects.
