@@ -1,0 +1,3 @@
+The button is very touchy and getting the interrupt to count or turn on an LED is very spotty. I believe the connections are all a little spotty with how they are wired on the breadboard. It also would have helped if I used an external ground and had an external power source for the op-amp that is separate from the Arduino. 
+
+Here is the youtube link of how far I got in my project: https://youtube.com/shorts/s56hutxCS7w?feature=share
